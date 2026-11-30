@@ -70,6 +70,11 @@ Approximately 1 minute and 32 seconds elapsed between the brute-force detection 
 The selected dashboard query returned 19 matching alerts.
 This number represents generated alerts rather than 19 independent password attempts.
 
+### Supporting Evidence
+The Wazuh event timeline demonstrates the progression from individual SSH authentication failures to brute-force detection and subsequent successful authentication.
+
+![SSH Brute Force Timeline](../screenshots/05-ssh-brute-force-timeline.png)
+
 ## 6. Primary Alert Analysis
 The highest-severity alert generated during the investigation was Wazuh rule 40112.
 
@@ -99,6 +104,11 @@ Nov 29 18:15:56 soc-endpoint-01 sshd-session[9086]: Accepted password for lotus 
 The original log confirms successful SSH password authentication for the lotus account.
 The two-hour difference between the original log timestamp and the dashboard presentation is consistent with UTC and local timezone differences.
 Reliable automatic clock synchronization remains an identified laboratory limitation.
+
+### Supporting Evidence
+The expanded correlation alert displays the successful authentication log, source IP, affected account and associated MITRE ATT&CK techniques.
+
+![Correlated SSH Authentication Alert](../screenshots/06-ssh-correlated-alert.png)
 
 ## 7. Detection Correlation Analysis
 Native Wazuh rules were examined to understand how individual authentication events contribute to higher-severity detections.
