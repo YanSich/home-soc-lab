@@ -168,6 +168,11 @@ Additional authentication-related alerts were observed, including rule 2502.
 These additional alerts demonstrate that multiple detection mechanisms may respond to overlapping authentication activity.
 The exact preceding authentication_failures group event responsible for triggering rule 40112 was not independently established.
 
+### Visual Validation Evidence
+The following event timeline demonstrates the successful generation of native Wazuh rules 5760, 5763 and 40112 during the controlled validation exercise.
+
+![Native Detection Rule Validation](../screenshots/05-ssh-brute-force-timeline.png)
+
 ## 8. Detection Engineering Decision
 
 An SSH-specific custom correlation rule was initially considered.
