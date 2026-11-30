@@ -70,6 +70,11 @@ Other application-related access denials were observed.
 The affected profile was associated with the firmware updater application, and the denied operation involved reading a kernel configuration parameter.
 No evidence of malicious execution or successful unauthorized access was identified within the reviewed telemetry.
 
+### Supporting Evidence
+The expanded Wazuh alert displays the original AppArmor denial, affected endpoint and associated detection rule.
+
+![AppArmor Denial Alert](../screenshots/03-apparmor-denial.png)
+
 ## 5. Findings
 - AppArmor was active and enforcing its configured security policies.
 - The requested read operation was successfully denied.
