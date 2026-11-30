@@ -53,6 +53,15 @@ The laboratory operates on a dedicated host-only virtual network with static IP 
 - Controlled brute-force detection validation
 - Authentication event correlation
 - Operational documentation and snapshot management
+  
+## Operational Environment
+The Wazuh Dashboard provides centralized security monitoring across Linux and Windows endpoints.
+
+![Wazuh Dashboard](screenshots/01-wazuh-dashboard.png)
+
+### Active Monitored Endpoints
+
+![Active Wazuh Agents](screenshots/02-active-agents.png)
 
 ## Security Investigations
 
