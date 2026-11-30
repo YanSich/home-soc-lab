@@ -51,6 +51,11 @@ All timestamps are presented in local laboratory time (UTC+2).
 The observed sequence occurred within approximately 18 seconds.
 Multiple alerts may originate from different logging mechanisms associated with the same authentication attempt. Therefore, the number of generated alerts should not automatically be interpreted as the number of independent authentication attempts.
 
+### Supporting Evidence
+The Wazuh event timeline shows authentication failures followed by successful privileged command execution.
+
+![Authentication Event Timeline](../screenshots/04-authentication-timeline.png)
+
 ## 5. Investigation Process
 
 ### 5.1 Initial Alert Analysis
