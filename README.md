@@ -6,6 +6,8 @@ A persistent, virtualized Security Operations Center (SOC) laboratory designed f
 **Platform:** VMware Workstation Pro  
 **Security monitoring platform:** Wazuh 4.14.10
 
+**AI Assistance:** This project was developed with AI-assisted technical guidance, troubleshooting, and documentation. All practical implementation, laboratory testing, and investigations were performed by me, with the documentation reviewed and edited for accuracy.
+
 ## Project Overview
 The objective of this project was to design, deploy, and validate a functional SOC environment that supports controlled security investigations across Linux and Windows systems.
 The laboratory was built from the ground up, covering network architecture, virtual infrastructure, centralized security monitoring, endpoint integration, firewall configuration, and detection validation.
